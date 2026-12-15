@@ -19,9 +19,9 @@ shasum -a 256 ADAM-0.2-beta.dmg
 
 ## License
 
-ADAM is **not open source**. © 2026 Andrew Hoorelbek, all rights reserved, under the [ADAM License 2.0](LICENSE) (also included in each installer as License.txt).
+ADAM is **not open source**. © 2026 Andrew Hoorelbek, all rights reserved, under the [ADAM License 2.1](LICENSE) (also included in each installer as License.txt).
 
-- Free for personal and nonprofit use, during the beta and after it. This does not expire.
+- Free for personal and nonprofit use, during the beta and after it. A version you got for free stays free for you; later versions may come under different terms.
 - You may change ADAM for your own use on your own devices.
 - Business use, and sharing copies or changes (including uploading them elsewhere), need written permission.
 
