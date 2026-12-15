@@ -1,0 +1,112 @@
+ADAM Beta License 1.0
+
+Copyright (c) 2026 Andrew Hoorelbek. All rights reserved.
+
+ADAM is not open source. These terms say what you may and may not do
+with it. Anything they do not allow needs written permission from the
+copyright holder.
+
+1. Definitions
+
+"The software" means ADAM: its apps, installer images, source code,
+documentation, models and other files, in any version.
+
+"The licensor" means Andrew Hoorelbek, the copyright holder.
+
+"You" means the person or organization using the software.
+
+"A beta release" means a version of the software that the licensor
+labels as a beta, alpha, preview or test version, or whose version
+number is below 1.0.
+
+"Noncommercial use" means use by an individual for personal purposes,
+or use by a nonprofit organization (such as a registered charity, school
+or public library) for its nonprofit activities, in either case with no
+payment, product, service or business advantage expected from the use.
+
+2. What you may do during the beta
+
+The licensor gives you permission, free of charge, to download, install
+and run beta releases of the software, for noncommercial use only.
+
+You may make copies only as needed to install and run the software and
+to keep a backup.
+
+You may change the software for your own noncommercial use, on your own
+devices. Your changed version is for you alone: section 3 still applies
+to it, so you may not share it, or any part of your changes that
+contains the software, without written permission.
+
+This permission is personal to you. You may not transfer it or grant it
+to others.
+
+3. What needs written permission
+
+Unless the licensor has given you written permission, you may not:
+
+  a. use the software commercially, including use by or for a business,
+     use in work you are paid for, or use to provide a service to others;
+  b. make new works based on the software for anyone other than
+     yourself, including other software that contains any part of it;
+  c. share, publish, upload, sell, rent, lend or otherwise make the
+     software available to anyone else, whether changed or not,
+     including its installer images and its source code (point others
+     to the licensor's official download page instead);
+  d. remove or change any copyright, license or other notice in it.
+
+4. The end of the beta
+
+This free permission covers beta releases only. It ends 30 days after
+the licensor publishes the first version of the software that is not a
+beta release, or 30 days after the licensor announces the end of the
+beta on the software's official release page, whichever comes first.
+After that, using the software requires a license on the licensor's
+terms at that time, which may include payment.
+
+The licensor may publish any version of the software under different
+terms.
+
+5. Source code and contributions
+
+If the licensor gives you access to the source code, for example by
+inviting you to its repository, you may read it and change it as
+section 2 allows. Submitting changes to the software (contributing) is
+by the licensor's invitation only, under the ADAM Contributor Agreement
+(CONTRIBUTOR_AGREEMENT.md). Access to the source code does not give you
+any other permission under section 3.
+
+6. Ownership and names
+
+The licensor keeps all rights in the software that these terms do not
+expressly give you. No other permission is implied. These terms do not
+give you any right to use the name "ADAM", its logo or the licensor's
+name, except to say truthfully that you use the software.
+
+7. Ending these terms
+
+If you break these terms, the licensor may tell you so in writing. If it
+is the first time, and you fully comply within 30 days of that notice,
+your permission continues. Otherwise your permission ends. When your
+permission ends, you must stop using the software and delete all copies
+you have.
+
+8. No warranty
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+BETA RELEASES ARE UNFINISHED AND MAY CONTAIN ERRORS. YOU USE THE
+SOFTWARE AT YOUR OWN RISK.
+
+9. Limitation of liability
+
+TO THE FULLEST EXTENT THE LAW ALLOWS, THE LICENSOR WILL NOT BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+ITS USE, INCLUDING ANY LOSS OF DATA, PROFITS OR BUSINESS.
+
+10. Permission requests
+
+To ask for permission that these terms do not give, for example to use
+the software in a business or to share it, or to ask to contribute,
+email the licensor at astrocreationistjob38.31@gmail.com.
