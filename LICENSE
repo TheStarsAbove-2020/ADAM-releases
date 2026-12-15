@@ -1,4 +1,4 @@
-ADAM Beta License 1.0
+ADAM License 2.0
 
 Copyright (c) 2026 Andrew Hoorelbek. All rights reserved.
 
@@ -15,19 +15,15 @@ documentation, models and other files, in any version.
 
 "You" means the person or organization using the software.
 
-"A beta release" means a version of the software that the licensor
-labels as a beta, alpha, preview or test version, or whose version
-number is below 1.0.
-
 "Noncommercial use" means use by an individual for personal purposes,
 or use by a nonprofit organization (such as a registered charity, school
 or public library) for its nonprofit activities, in either case with no
 payment, product, service or business advantage expected from the use.
 
-2. What you may do during the beta
+2. What you may do
 
 The licensor gives you permission, free of charge, to download, install
-and run beta releases of the software, for noncommercial use only.
+and run the software, for noncommercial use only.
 
 You may make copies only as needed to install and run the software and
 to keep a backup.
@@ -54,17 +50,16 @@ Unless the licensor has given you written permission, you may not:
      to the licensor's official download page instead);
   d. remove or change any copyright, license or other notice in it.
 
-4. The end of the beta
+4. Free for good
 
-This free permission covers beta releases only. It ends 30 days after
-the licensor publishes the first version of the software that is not a
-beta release, or 30 days after the licensor announces the end of the
-beta on the software's official release page, whichever comes first.
-After that, using the software requires a license on the licensor's
-terms at that time, which may include payment.
+The permission in section 2 covers every version of the software,
+including beta releases and every release after the beta, and it does
+not expire. Noncommercial use of the software is free of charge and
+stays free: the licensor will not ask you to pay for it. Your permission
+ends only as section 7 says.
 
-The licensor may publish any version of the software under different
-terms.
+The licensor may offer separate licenses, which may be paid, for uses
+that need written permission under section 3, such as commercial use.
 
 5. Source code and contributions
 
@@ -95,7 +90,7 @@ you have.
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
 OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-BETA RELEASES ARE UNFINISHED AND MAY CONTAIN ERRORS. YOU USE THE
+THE SOFTWARE MAY CONTAIN ERRORS. YOU USE THE
 SOFTWARE AT YOUR OWN RISK.
 
 9. Limitation of liability
