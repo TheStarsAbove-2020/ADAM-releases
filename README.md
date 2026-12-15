@@ -1,16 +1,17 @@
 # ADAM
 
-**ADAM** (*Another Deterministic AI Model*) is a personal assistant for the Mac that runs **on your own computer**. You talk to it in plain English, by typing or by voice. It can answer questions, look things up, handle your mail, messages, calendar and files, and run longer tasks for you step by step, asking first before it does anything that matters.
+**ADAM** (*Another Deterministic AI Model*) is an AI assistant for **creation science** that runs **on your own Mac**. Ask it about Genesis, the Flood, geology, the fossil record, biology or the age of the earth, and it answers from creation-science research and Scripture, naming its sources. It is also a full personal assistant: it can look things up, handle your mail, messages, calendar and files, and run longer tasks step by step, asking first before it does anything that matters.
 
 **This repository holds only the installers.** ADAM's source code is private.
 
 ## Why ADAM exists
 
-Most assistants send everything you say to a company's servers. ADAM was built on the opposite idea:
+ADAM's focus is **creation science**. Most AI assistants are trained on the internet and repeat whatever it says most often, so a question about origins usually gets one side of the story, or an answer that sounds sure but has no source behind it. ADAM is built to do better:
 
-- **Your data stays yours.** The AI model runs on your Mac. Your chats, memory, accounts and files stay on your computer. Nothing is uploaded to train someone else's model.
+- **Creation science first.** ADAM searches peer-reviewed creation research, more than a thousand articles from the *Creation Research Society Quarterly*, along with the Bible and classic works of theology. It answers from those sources and tells you which article, verse or book an answer came from, so you can check it yourself.
+- **For learning and research.** It's made for students, teachers, homeschool families, pastors, researchers and anyone curious about origins who wants to dig into the evidence and the arguments.
+- **Your data stays yours.** The AI model runs on your Mac. Your questions, chats, memory and files stay on your computer, and nothing is uploaded to train someone else's model.
 - **It answers to you.** ADAM shows you what it is about to do, and anything risky waits for your Approve or Deny.
-- **It's grounded, not guessed.** ADAM can search a built-in library of trusted sources (the Bible, classic theology and commentaries, and creation-science research) and cite where an answer came from instead of making one up.
 - **It's free for everyday people.** Personal and nonprofit use costs nothing (see [License](#license)).
 
 ## What ADAM can do
@@ -36,10 +37,10 @@ Most assistants send everything you say to a company's servers. ADAM was built o
 - Keeps its own personality and notes, which it updates over time.
 - Uses separate profiles, so each person on the Mac has their own settings and memory.
 
-**Knowledge library**
+**Creation-science knowledge library**
+- Searches more than a thousand articles from the *Creation Research Society Quarterly* on geology, the Flood, biology, genetics, astronomy, fossils and more (see [Copyright notices](#copyright-notices)).
 - Looks up any Bible verse by reference from public-domain translations (KJV, ASV, Geneva, Douay-Rheims, Brenton's Septuagint, Westcott-Hort).
 - Searches over a hundred classic books: Luther, Calvin, the Puritans, Westminster, Matthew Henry's commentary, Hebrew and Greek grammars and more.
-- Searches more than a thousand articles from the *Creation Research Society Quarterly* (see [Copyright notices](#copyright-notices)).
 - Answers by meaning, not just keywords, and names its sources.
 
 **Voice**
@@ -78,7 +79,7 @@ These are ideas being considered, **not promises or dates**:
 - Easier phone setup, straight from the Mac app.
 - Passwords stored in the macOS Keychain.
 - A wake word trained on more voices, for better accuracy.
-- More sources in the knowledge library.
+- More creation-science sources in the knowledge library, and better ways to explore them (for example by topic or author).
 
 ## Install
 
