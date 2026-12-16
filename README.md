@@ -20,7 +20,9 @@ ADAM's focus is **creation science**. Most AI assistants are trained on the inte
 - Holds a real conversation with replies that stream in as they're written, formatted with headings, lists, tables and code.
 - Shows its reasoning when you want it ("Thought for …"), with adjustable thinking levels from quick to thorough.
 - Keeps separate conversations you can come back to.
-- Picks the right AI model for your Mac's memory automatically, and tells you if it had to use a smaller one.
+- Picks the right AI model for your Mac's memory automatically, and tells you if it had to use a smaller one. You can also choose the model yourself, right in the chat.
+- Takes pictures and audio clips you attach (📎, or drag and drop in the Mac app), and looks at or listens to them before it answers.
+- **Shows you pictures:** ask "show me a screenshot", "show me a picture of a trilobite" or "what does Archaeopteryx look like?" and the pictures appear under the reply, with the photographer's credit and a link to the source. Click one to see it full size.
 
 **Do things for you**
 - **Web:** searches the internet and reads pages for you.
@@ -30,7 +32,7 @@ ADAM's focus is **creation science**. Most AI assistants are trained on the inte
 - **Files and documents:** finds, reads and writes files, including PDFs.
 - **Terminal:** runs commands on your Mac. Destructive ones always need your approval, even in full-permission mode.
 - **Missions:** takes on bigger jobs in steps (Understand → Plan → Act → Verify → Report) with a checklist you can follow.
-- **Vision:** looks at screenshots and webcam frames (optional model).
+- **Vision:** looks at screenshots and webcam frames, and finds pictures on Wikimedia Commons and Openverse.
 
 **Remember and learn**
 - Remembers facts about you and your preferences, and you can see and edit what it remembers.
@@ -57,7 +59,7 @@ ADAM's focus is **creation science**. Most AI assistants are trained on the inte
 
 ADAM is in **beta**: it works, but it's unfinished, and some things aren't ready. Being honest about them:
 
-- **Apple silicon only.** It needs a Mac with an M1 chip or newer, macOS 14 or later, and at least 16 GB of memory (32 GB or more recommended).
+- **Apple silicon only.** It needs a Mac with an M1 chip or newer, macOS 14 or later, and 16 GB of memory or more (32 GB or more recommended). Macs with less memory get a small all-in-one model (LFM3-Omni); that setup is new and less tested.
 - **The installer is a lighter build.** Some features currently only work in the developer setup, not from the installer:
   - talking to ADAM with your microphone (dictation),
   - the "Hey Adam" wake word,
@@ -91,7 +93,7 @@ These are ideas being considered, **not promises or dates**:
 Each release lists the installer's SHA-256 so you can check your download:
 
 ```
-shasum -a 256 ADAM-0.3-beta.dmg
+shasum -a 256 ADAM-0.4-beta.dmg
 ```
 
 ## License
