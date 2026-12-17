@@ -46,11 +46,13 @@ ADAM's focus is **creation science**. Most AI assistants are trained on the inte
 - Answers by meaning, not just keywords, and names its sources.
 
 **Voice**
+- Understands your speech offline, with a choice of speech engines to suit your Mac: Parakeet v3 (2.5 GB, the most accurate, 25 languages), Parakeet v3 Compact (488 MB, the same model, runs on the processor), Parakeet Light (104 MB, English) or Moonshine Tiny (30 MB, English, best in a quiet room). It tells you which one is really listening.
 - Reads replies aloud in a natural voice that runs offline on your Mac, starting while the reply is still being written.
 - Says links, dates, times, phone numbers, tables and abbreviations the way a person would.
 - Lets you choose from several voices and teach it how to pronounce names.
 
 **Mac app and phone**
+- Sets itself up: a first-run walk-through checks your Mac, lets you pick the brain, voice and extras (each with its download size), installs everything, including Ollama if it's missing, and shows the progress of each piece.
 - Comes as a native Mac app with a menu-bar icon and a floating window on ⌃⌥Space that works over any app, even in full screen.
 - Has a web page you can open on your iPhone on your home Wi-Fi and add to your Home Screen like an app.
 - Shows approval requests as Mac notifications with Approve and Deny buttons.
@@ -61,11 +63,11 @@ ADAM is in **beta**: it works, but it's unfinished, and some things aren't ready
 
 - **Apple silicon only.** It needs a Mac with an M1 chip or newer, macOS 14 or later, and 16 GB of memory or more (32 GB or more recommended). Macs with less memory get a small all-in-one model (LFM3-Omni); that setup is new and less tested.
 - **The installer is a lighter build.** Some features currently only work in the developer setup, not from the installer:
-  - talking to ADAM with your microphone (dictation),
+  - talking to ADAM with your microphone (dictation): the setup now installs the speech engine, but recordings still need ffmpeg, which isn't included yet (`brew install ffmpeg` adds it),
   - the "Hey Adam" wake word,
   - controlling a real web browser (clicking and filling in pages),
   - the knowledge library itself (the Bible, books and CRS articles aren't included in the installer yet).
-- **The first setup needs the internet.** ADAM downloads Ollama and an AI model (several gigabytes). After that, chatting works offline; web search, mail and similar features of course need a connection.
+- **The first setup needs the internet.** ADAM downloads Ollama (if you don't have it) and the AI models you pick (several gigabytes in total). After that, chatting works offline; web search, mail and similar features of course need a connection.
 - **It isn't notarized by Apple yet.** macOS warns you the first time you open it (see [Install](#install)).
 - **Using it from your phone takes some setup** (home Wi-Fi plus a certificate on the phone).
 - **No Windows, Linux, Intel Mac or iPhone app.**
@@ -76,7 +78,7 @@ ADAM is in **beta**: it works, but it's unfinished, and some things aren't ready
 
 These are ideas being considered, **not promises or dates**:
 
-- Microphone, wake word and the knowledge library in the installer.
+- Dictation without ffmpeg, the wake word and the knowledge library in the installer.
 - An installer signed and notarized by Apple, so there's no warning on first launch.
 - Easier phone setup, straight from the Mac app.
 - Passwords stored in the macOS Keychain.
@@ -88,12 +90,12 @@ These are ideas being considered, **not promises or dates**:
 1. Download `ADAM-<version>.dmg` from [Releases](../../releases).
 2. Open it and drag **ADAM** to Applications. If you're updating, replace the old copy; your settings and data are kept.
 3. The first time, right-click **ADAM → Open → Open**. macOS asks only once.
-4. The setup wizard installs Ollama and the right model for your Mac.
+4. The setup walk-through starts. It checks for **Ollama**, the free app that runs ADAM's models. If it's missing, click **Install Ollama for me**, or follow the three steps it shows to install it yourself from [ollama.com](https://ollama.com/download). Then pick your brain, voice and extras, and ADAM installs them.
 
 Each release lists the installer's SHA-256 so you can check your download:
 
 ```
-shasum -a 256 ADAM-0.4.2-beta.dmg
+shasum -a 256 ADAM-0.4.3-beta.dmg
 ```
 
 ## License
