@@ -52,7 +52,7 @@ ADAM's focus is **creation science**. Most AI assistants are trained on the inte
 - Lets you choose from several voices and teach it how to pronounce names.
 
 **Mac app and phone**
-- Sets itself up: a first-run walk-through checks your Mac, lets you pick the brain, voice and extras (each with its download size), installs everything, including Ollama if it's missing, and shows the progress of each piece.
+- Sets itself up: a first-run walk-through checks your Mac, lets you pick the brain, voice and extras (each with its full size), installs everything, including Ollama if it's missing, and shows the progress of each piece.
 - Comes as a native Mac app with a menu-bar icon and a floating window on ⌃⌥Space that works over any app, even in full screen.
 - Has a web page you can open on your iPhone on your home Wi-Fi and add to your Home Screen like an app.
 - Shows approval requests as Mac notifications with Approve and Deny buttons.
@@ -61,9 +61,9 @@ ADAM's focus is **creation science**. Most AI assistants are trained on the inte
 
 ADAM is in **beta**: it works, but it's unfinished, and some things aren't ready. Being honest about them:
 
-- **Apple silicon only.** It needs a Mac with an M1 chip or newer, macOS 14 or later, and 16 GB of memory or more (32 GB or more recommended). Macs with less memory get a small all-in-one model (LFM3-Omni); that setup is new and less tested.
+- **Apple silicon only.** It needs a Mac with an M1 chip or newer, macOS 14 or later, and 16 GB of memory or more (24 GB or more recommended). Under 24 GB the brain is a small all-in-one model, LFM3-Omni, by default; that setup is newer and less tested. Qwen 3.5 9B can still be picked from 16 GB, but it's tight.
 - **The installer is a lighter build.** Some features currently only work in the developer setup, not from the installer:
-  - talking to ADAM with your microphone (dictation): the setup now installs the speech engine, but recordings still need ffmpeg, which isn't included yet (`brew install ffmpeg` adds it),
+  - dictation in the web page: the Mac app's dictation works without anything extra, but the browser records in a format that needs ffmpeg, which isn't included (`brew install ffmpeg` adds it),
   - the "Hey Adam" wake word,
   - controlling a real web browser (clicking and filling in pages),
   - the knowledge library itself (the Bible, books and CRS articles aren't included in the installer yet).
@@ -78,7 +78,7 @@ ADAM is in **beta**: it works, but it's unfinished, and some things aren't ready
 
 These are ideas being considered, **not promises or dates**:
 
-- Dictation without ffmpeg, the wake word and the knowledge library in the installer.
+- The wake word and the knowledge library in the installer.
 - An installer signed and notarized by Apple, so there's no warning on first launch.
 - Easier phone setup, straight from the Mac app.
 - Passwords stored in the macOS Keychain.
@@ -95,7 +95,7 @@ These are ideas being considered, **not promises or dates**:
 Each release lists the installer's SHA-256 so you can check your download:
 
 ```
-shasum -a 256 ADAM-0.4.3-beta.dmg
+shasum -a 256 ADAM-0.4.4-beta.dmg
 ```
 
 ## License
