@@ -95,7 +95,7 @@ These are ideas being considered, **not promises or dates**:
 Each release lists the installer's SHA-256 so you can check your download:
 
 ```
-shasum -a 256 ADAM-0.4.4-beta.dmg
+shasum -a 256 ADAM-0.4.5-beta.dmg
 ```
 
 ## License
